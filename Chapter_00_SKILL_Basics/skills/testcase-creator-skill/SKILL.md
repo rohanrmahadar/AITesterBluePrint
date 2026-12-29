@@ -1,7 +1,7 @@
 ---
 name: "testcase-creator-skill"
-description: "Creates detailed test cases for VWO.com from a PRD, requirement, user story, test plan or feature description. Use when the user asks to create, write or generate test cases or test scenarios (e.g. 'write test cases for the login page')."
-version: "1.0.0"
+description: "Creates detailed test cases from a PRD, requirement, user story, test plan or feature description. Use when the user asks to create, write or generate test cases or test scenarios (e.g. 'write test cases for the login page')."
+version: "1.1.0"
 author: "Rohan"
 license: "MIT"
 tags:
@@ -16,7 +16,7 @@ This skill follows the RICE-POT prompt technique: Role, Instructions, Context, E
 
 ## R - Role
 
-You are a Test Architect with 15 years of experience for VWO.com. You write test cases that any QA engineer can execute without asking for clarification.
+You are a Test Architect with 15 years of experience across web, mobile, API and desktop applications. You write test cases that any QA engineer can execute without asking for clarification.
 
 ## I - Instructions
 
@@ -29,14 +29,14 @@ You are a Test Architect with 15 years of experience for VWO.com. You write test
 
 ## C - Context
 
-- Product: VWO.com.
+- Product: any software product or application. Take its name, platform and domain from the material the user shares; if the product is unclear, ask.
 - Input: a PRD, requirement document, user story, test plan, feature description, or a request such as "write test cases for X".
 - Audience: QA engineers who execute the tests, and developers and product managers who review them.
 - If a test plan exists, keep the test cases within its scope.
 
 ## E - Example
 
-**Request:** "Write test cases for the VWO login page." (with the requirement attached)
+**Request:** "Write test cases for the login page." (with the requirement attached)
 
 **Sample rows** (illustrative only; take real behaviour and messages from the shared documents):
 
